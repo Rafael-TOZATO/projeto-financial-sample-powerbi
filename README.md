@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="star-schema-power-bi-modelagem-dimensional-banner.png" alt="Star Schema Power BI Modelagem Dimensional Banner" width="100%">
+  <img src="1795837667836.gif" alt="Modelagem Dimensional Star Schema e Power BI — Financial Sample" title="Modelagem Dimensional Star Schema e Power BI — Financial Sample" width="100%">
 </p>
 
 <p align="center">

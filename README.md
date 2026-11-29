@@ -2,27 +2,15 @@
   <img src="1795837667836.gif" alt="Modelagem Dimensional Star Schema e Power BI — Financial Sample" title="Modelagem Dimensional Star Schema e Power BI — Financial Sample" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
-  <img src="https://img.shields.io/badge/CI%2FCD-Active-success?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD">
-  <img src="https://img.shields.io/badge/CodeQL-Protected-blue?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL">
-  <img src="https://img.shields.io/badge/Auto--Merge-Streamlined-informational?style=for-the-badge&logo=git&logoColor=white" alt="Auto-Merge">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-4.0-critical?style=for-the-badge&logo=appveyor&logoColor=white" alt="Governança 4.0">
-  <img src="https://img.shields.io/badge/Security-Secured%20%26%20Verified-success?style=for-the-badge&logo=security&logoColor=white" alt="Security">
-</p>
-
 <h1 align="center">Financial Sample — Modelagem Dimensional com Power BI</h1>
 
 <p align="center">
   <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
-    <img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+    <img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
   </a>
+  <img src="https://img.shields.io/badge/Data%20Modeling-Star%20Schema-0284c7?style=flat-square" alt="Modelagem Dimensional Star Schema">
   <a href="https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License MIT">
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License MIT">
   </a>
 </p>
 

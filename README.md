@@ -2,7 +2,7 @@
   <img src="1795837667836.gif" alt="Modelagem Dimensional Star Schema e Power BI — Financial Sample" title="Modelagem Dimensional Star Schema e Power BI — Financial Sample" width="100%">
 </p>
 
-<h1 align="center">Financial Sample — Modelagem Dimensional com Power BI</h1>
+<h1 align="center">Financial Sample — Modelagem Dimensional - Power BI</h1>
 
 <p align="center">
   <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi">
